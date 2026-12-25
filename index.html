@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="vi" data-khoa="ssuQKHZM8CYatPAdoIuvYw==" data-vong="600000">
+<head>
+<meta charset="utf-8">
+<title>Dashboard Social O-Tech</title>
+<meta name="claude:search" content="Dashboard số liệu Facebook và quảng cáo Meta: lượt xem, video, người theo dõi, tương tác, tin nhắn, chi phí quảng cáo. Người xem chọn Page và khoảng thời gian, chuyển qua 8 tab, so kỳ này với kỳ trước, xem lịch đăng bài đi cùng kết quả ra sao, tra từ điển chỉ số. Trang có dải xanh trời với ô số lớn, biểu đồ đường và bảng sắp xếp được, giống báo cáo Meta Business Suite.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@600;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="controls">
+      <strong>Dashboard Social O-Tech</strong>
+      <label for="page">Page <select id="page"></select></label>
+      <div id="period" role="group" aria-label="Khoảng thời gian"></div>
+    </div>
+    <h1 id="finding">Đang tải số liệu…</h1>
+    <form id="lock" hidden>
+      <label for="password">Mật khẩu <input id="password" type="password" autocomplete="current-password" required></label>
+      <button>Mở dashboard</button>
+      <p id="lock-note" role="status"></p>
+    </form>
+    <p id="range"></p>
+    <div id="tiles"></div>
+  </div>
+</header>
+<nav id="tabs" class="scroll" aria-label="Các phần của dashboard"></nav>
+<main id="cards" class="wrap"></main>
+<footer class="wrap">
+  <p id="stamp"></p>
+  <p>Số lấy từ kho dữ liệu O-Tech, nguồn là Meta và So9. Trang này là bản chụp, không tự cập nhật. Bảng dài chỉ có 150 dòng đầu.</p>
+</footer>
+<script src="dashboard-unlock.js"></script>
+<script src="dashboard-cards.js"></script>
+<script src="dashboard-panels.js"></script>
+<script src="dashboard-app.js"></script>
+</body>
+</html>
