@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="vi" data-web>
+<head>
+<meta charset="utf-8">
+<title>Dữ liệu gốc Social O-Tech</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="raw-data.css?v=3a6a921f">
+</head>
+<body>
+<svg hidden>
+  <symbol id="i-chu" viewBox="0 0 16 16"><path d="M3 4V3h10v1M8 3v10M6 13h4"/></symbol>
+  <symbol id="i-chon" viewBox="0 0 16 16"><circle cx="8" cy="8" r="5.5"/><path d="M5.8 7.2 8 9.4l2.2-2.2"/></symbol>
+  <symbol id="i-so" viewBox="0 0 16 16"><path d="M6.5 2.5 5 13.5M11 2.5 9.500 13.500M3 6h10.500M2.500 10H13"/></symbol>
+  <symbol id="i-ngay" viewBox="0 0 16 16"><path d="M2.500 3.500h11v10h-11zM2.500 6.500h11M5.500 2v3M10.500 2v3"/></symbol>
+  <symbol id="i-gio" viewBox="0 0 16 16"><circle cx="8" cy="8" r="5.5"/><path d="M8 5v3.200l2 1.300"/></symbol>
+  <symbol id="i-link" viewBox="0 0 16 16"><path d="M6.500 9.500l3-3M7 5l1.500-1.500a2.500 2.500 0 0 1 4 3.500L11 8.500M9 11l-1.500 1.500a2.500 2.500 0 0 1-4-3.500L5 7.500"/></symbol>
+  <symbol id="i-co" viewBox="0 0 16 16"><path d="M2.500 2.500h11v11h-11zM5 8l2 2 4-4.500"/></symbol>
+  <symbol id="i-bang" viewBox="0 0 16 16"><path d="M2.500 3h11v10h-11zM2.500 6.500h11M6.500 6.500V13"/></symbol>
+  <symbol id="i-sao" viewBox="0 0 16 16"><path d="M8 2.200l1.800 3.700 4 .6-2.900 2.800.7 4L8 11.400l-3.600 1.900.7-4L2.200 6.500l4-.6z"/></symbol>
+</svg>
+<aside id="side">
+  <strong>Dữ liệu gốc</strong>
+  <a class="home" href="./" hidden>Sang dashboard Social</a>
+  <a class="home" href="hieu-qua-page.html" hidden>Sang trang Hiệu quả Page</a>
+  <label><span class="off">Tìm bảng</span><input id="find-table" type="search" placeholder="Tìm bảng"></label>
+  <nav id="tables" aria-label="Các bảng"></nav>
+</aside>
+<main>
+  <header>
+    <button id="menu" type="button" aria-expanded="false" aria-controls="side"><svg class="i" aria-hidden="true"><use href="#i-bang"/></svg>Chọn bảng</button>
+    <h1 id="finding">Đang tải dữ liệu…</h1>
+    <div id="modes" role="group" aria-label="Cách xem bảng"></div>
+    <div id="about"></div>
+  </header>
+  <div id="tabs" role="group" aria-label="Xem theo nhóm"></div>
+  <div id="tools"></div>
+  <div id="groups" role="group" aria-label="Tới nhóm chỉ số"></div>
+  <div id="sheet" tabindex="0" role="table" hidden></div>
+  <div id="page" hidden></div>
+</main>
+<dialog id="record" aria-labelledby="record-name"></dialog>
+<script src="load-numbers.js?v=df9d410d"></script>
+<script src="raw-data-grid.js?v=efb63ff5"></script>
+<script src="raw-data-views.js?v=02be2381"></script>
+<script src="raw-data-app.js?v=78bbf274"></script>
+</body>
+</html>
